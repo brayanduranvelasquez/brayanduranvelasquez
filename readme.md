@@ -1,22 +1,20 @@
 # ¡Hola, soy Brayan! 👋🏻
 
-Con más de **+4 años de experiencia**, me he especializado en la creación de sitios web y aplicaciones móviles para Android. 👀🖥️
+Con **+5 años de experiencia**, me especializo en el desarrollo de interfaces web de alto rendimiento y aplicaciones móviles multiplataforma. 👀🖥️
 
 ### 🛠️ ¿Qué estoy construyendo?
-Actualmente enfocado en el desarrollo de **sistemas web modernos**, aplicando mis conocimientos en arquitectura de interfaces y potenciando el flujo de trabajo con **herramientas de IA** para acelerar la entrega de software de calidad. 💪🏻
+Actualmente enfocado en la arquitectura de **sistemas web y móviles modernos**, integrando **flujos de trabajo asistidos por IA** para acelerar el prototipado, optimizar el código y entregar productos digitales de calidad. 💪🏻
 
-### 💻 Stack Tecnológico
-* **Frontend (Mayor Fortaleza):** React, Next.js y Expo. 🚀
-* **Backend:** Express y NestJS (este último en progreso).
-* **Base de Datos:** MongoDB y PostgreSQL.
+### 💻 Stack Principal
+- **Frontend & Mobile (Especialidad):** React, Next.js, TypeScript y Expo (React Native). 🚀
+- **Integración & Backend:** Consumo de APIs REST/GraphQL, Express, NestJS, PostgreSQL y MongoDB.
 
 ---
 
 ### ☕ Fuera del código
-* 🎮 **Gamer:** Me encuentras en el rol de **Jungla** en *Honor of Kings* o sobreviviendo en *Farlight 84*.
-* ☀️ **Morning person:** Disfruto empezar el día temprano.
-* 🏋️‍♂️ **Gym:** Entrenar es parte de mi rutina para mantenerme enfocado y con energía.
-* ☕ **Latte lover:** Nada como un buen café con leche para acompañar la jornada.
+- 🎮 **Gamer:** Jugando **Jungla** en *Honor of Kings* o partidas en *Fortnite*.
+- 🏋️‍♂️ **Gym:** Entrenar es clave para mantenerme enfocado y con energía.
+- ☕ **Latte lover:** Nada como un buen café con leche para arrancar la jornada.
 
 ### 🔗 Conecta conmigo
-* 🌍 [**Portafolio**](https://brayan-duran-portfolio.vercel.app)
+- 🌍 [**Portafolio**](https://brayan-duran-portfolio.vercel.app)
